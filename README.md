@@ -1,4 +1,4 @@
-# Hi, I'm Mukti Kumari 👋
+# Hi, I'm Mukti Kumari 
 
 ### Aspiring Software Development Engineer | Java Backend Developer
 
